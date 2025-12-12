@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036522983910",
+    "project_id": "analytics-1689a",
+    "storage_bucket": "analytics-1689a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036522983910:android:8d2c9a9e107d0b9abec627",
+        "android_client_info": {
+          "package_name": "com.example.flutter_analytics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjUqNEp2aZ9fhLFjHfXvYaHLsGj_mrX04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
